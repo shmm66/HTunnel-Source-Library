@@ -32,7 +32,7 @@ WORKERS = 10
 CONNECT_TIMEOUT = 2.5
 RESPONSE_TIMEOUT = 3.0
 RECENT_HOURS = 24
-ALLOWED_SOURCE_HOSTS = {"raw.githubusercontent.com", "t.me"}
+ALLOWED_SOURCE_HOSTS = {"raw.githubusercontent.com", "t.me", "iwizard7.github.io"}
 LINK_RE = re.compile(r"(?i)(?:https?://t\.me/proxy|tg://proxy)\?[^\s<>\"']+")
 
 
