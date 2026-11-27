@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "protocol": "MTProto",
+    "max_source_bytes": 2097152,
+    "max_test_candidates_per_run": 300,
+    "test_method": "obfuscated2 handshake + req_pq_multi + valid resPQ",
+    "exclude_non_public_dns": true,
+    "note": "Only these public sources are read. Every candidate is retested by this repository; upstream verified labels are not trusted as our result."
+  },
+  "raw_sources": [
+    {
+      "id": "iwizard7-mtproxy-working",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/iwizard7/MTProxy_list/data/working.txt",
+      "trust": "upstream-real-handshake"
+    },
+    {
+      "id": "iwizard7-mtproxy-stable",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/iwizard7/MTProxy_list/data/stable.txt",
+      "trust": "upstream-24h-stability"
+    },
+    {
+      "id": "tgmtproxy-public-list",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/tgmtproxy/telegram-mtproto-proxy-list/main/proxies.txt",
+      "trust": "community-upstream-verified"
+    },
+    {
+      "id": "tgmtproxy-pages-list",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/tgmtproxy/mtproxy/main/proxies.txt",
+      "trust": "community-upstream-verified"
+    }
+  ],
+  "telegram_channels": [
+    "mtproxies",
+    "mtp4tg",
+    "TelMTProto"
+  ],
+  "excluded": [
+    {
+      "source": "SOCKS5 and HTTP proxy lists",
+      "reason": "Not MTProto; they require a different Telegram proxy type and checker."
+    }
+  ]
+}
