@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "protocols": ["vless", "vmess", "trojan", "ss", "hysteria2"],
+    "require_https_sources": true,
+    "reject_explicit_insecure_tls": true,
+    "reject_vless_without_tls_or_reality": true,
+    "reject_private_ip_literals": true,
+    "max_source_bytes": 3145728,
+    "max_fallback_age_days": 30,
+    "note": "Only public sources are collected. Syntax checks do not prove reachability, operator trust, privacy, or safety."
+  },
+  "raw_sources": [
+    {
+      "id": "raydikalx-verified",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs_base64.txt",
+      "encoding": "base64",
+      "trust": "upstream-reported-verified",
+      "note": "Upstream reports multi-round HTTP reachability tests from its own runner; not tested from HTunnel user networks."
+    },
+    {
+      "id": "chaishpish-public-subscription",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/chaishpish/free_server_v2ray/main/%40TFMTProto",
+      "encoding": "plain",
+      "trust": "community"
+    },
+    {
+      "id": "v2rayroot-vless",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/main/Config/vless.txt",
+      "encoding": "plain",
+      "trust": "community"
+    },
+    {
+      "id": "v2rayroot-vmess",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/main/Config/vmess.txt",
+      "encoding": "plain",
+      "trust": "community"
+    },
+    {
+      "id": "v2rayroot-shadowsocks",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/main/Config/shadowsocks.txt",
+      "encoding": "plain",
+      "trust": "community"
+    },
+    {
+      "id": "whitedns-subscription",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/iampedii/whitedns-sub/main/base64.txt",
+      "encoding": "base64",
+      "trust": "community"
+    },
+    {
+      "id": "multi-proxy-config-fetcher",
+      "kind": "raw",
+      "url": "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/main/configs/proxy_configs.txt",
+      "encoding": "plain",
+      "trust": "community"
+    }
+  ],
+  "telegram_channels": [
+    "Alpha_V2ray_Iran",
+    "Farah_VPN",
+    "ZibaNabz",
+    "vaddress",
+    "Letiranbreath",
+    "mitivpn",
+    "xgvpn",
+    "v2ray_free_conf"
+  ],
+  "excluded_sources": [
+    {
+      "name": "iMTProto",
+      "reason": "MTProto is a Telegram-native proxy protocol, not an Xray outbound supported by this HTunnel feed."
+    }
+  ]
+}
