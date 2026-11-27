@@ -12,13 +12,13 @@
     {
       "id": "iwizard7-mtproxy-working",
       "kind": "raw",
-      "url": "https://raw.githubusercontent.com/iwizard7/MTProxy_list/data/working.txt",
+      "url": "https://iwizard7.github.io/MTProxy_list/working.txt",
       "trust": "upstream-real-handshake"
     },
     {
       "id": "iwizard7-mtproxy-stable",
       "kind": "raw",
-      "url": "https://raw.githubusercontent.com/iwizard7/MTProxy_list/data/stable.txt",
+      "url": "https://iwizard7.github.io/MTProxy_list/stable.txt",
       "trust": "upstream-24h-stability"
     },
     {
