@@ -1,14 +1,14 @@
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.225:443?sni=cdn.indyourperfectremotetechjobfromthecomfortofhome.com#
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.147.152:443?#
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.147.74:443?#
+trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?host=ganniniang-hahaha.pages.dev&path=/&sni=ganniniang-hahaha.pages.dev&type=ws#CR
+trojan://nlfspgsabvmw7b6n@panel.443plus.com:48258?fp=chrome&pbk=ha8EOLtzvSMPaOiLgSKA37L8knGHDjv_X31Y2KlCeTU&security=reality&sid=3ddc6c39&sni=google.com&spx=%2F993e76067930e8b&type=tcp#filembad-77
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@dry-snowflake-b29f.vpnetwork3567.workers.dev:443?sni=dry-snowflake-b29f.vpnetwork3567.workers.dev&type=ws&path=%2F&alpn=http%2F1.1&fp=chrome#%F0%9F%87%B2%F0%9F%87%A9%20%7C%20%40WhiteDNS%20%7C%20MD2%7C4.2MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-MD
 trojan://963A4918-A630-29DA-A873-093CDF8AD784@188.114.98.0:443?sni=dry-snowflake-b29f.vpnetwork3567.workers.dev&type=ws&path=%2F&alpn=http%2F1.1&fp=unsafe#%F0%9F%87%B2%F0%9F%87%A9%20%7C%20%40WhiteDNS%20%7C%20MD2%7C5.5MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-MD
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.225:443?sni=cdn.indyourperfectremotetechjobfromthecomfortofhome.com#
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.13:443?security=tls&sni=blog.unlockyourfuturefindyourperfectcareer.com#
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.147.152:443?#
 trojan://ha97taa34p3pimbu@nexiateam.totallynotx.com:16797?security=reality&pbk=rGcHrF2B0ERQ9yDK4svP2BvzBUNEYXpx6g_-VodOhCc&headerType=none&fp=chrome&spx=/6506edf51a85e49&type=tcp&sni=i.s-microsoft.com&sid=203c1158a69b#NL
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.147.74:443?#
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.244:443?#
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.33:443?sni=courses.yourultimateprofessionalcareerhub.com#
-trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?host=ganniniang-hahaha.pages.dev&path=/&sni=ganniniang-hahaha.pages.dev&type=ws#CR
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.106.186.46:443?security=tls&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=cdn.findlocaljobnetworkandbuildcommunityconnections.com#
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.122.25:443?sni=cdn.searchnationwidecareerchangehelperandguidancetoday.com#
 trojan://MiTiVPN@151.101.56.101:443?path=%40mehrosaboran&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn---ss--s---mitivpn-5.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#canfingV2rayNG-58
@@ -22,6 +22,7 @@ trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.59:443?security=tls&insecu
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.203:443?#
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.13:443?sni=blog.unlockyourfuturefindyourperfectcareer.com#
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@170.101.101.112:443?security=tls&sni=resources.explorecreativejobsandenhanceyourcareerportfolio.com&fp=chrome&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40TFMTProto
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@dry-snowflake-b29f.vpnetwork3567.workers.dev:443?sni=dry-snowflake-b29f.vpnetwork3567.workers.dev&type=ws&path=%2F&alpn=http%2F1.1&fp=chrome#%F0%9F%87%B2%F0%9F%87%A9%20%7C%20%40WhiteDNS%20%7C%20MD2%7C4.2MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-MD
 trojan://humanity@45.80.111.7:443?path=%2Fassignment&security=tls&insecure=0&type=ws&allowInsecure=0&sni=www.calmlunch.com#canfingV2rayNG-70
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.158:443?#
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@15.235.184.127:443?allowInsecure=0&sni=exploredigitaljobplatformandfindonlinework.com#
