@@ -14,12 +14,12 @@ hysteria2://96c798f6-4645-11ee-b8a1-f23c9164ca5d@479c54e2-tpneo0-u10a65-1os43.hk
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#🇦🇪
 hysteria2://ae5338ae-9a70-58c9-3d47-7d54a5675715@203.198.86.142:443?sni=ea47f944-tmm5c0-tv7dx2-py5w.nw4.hyhuawei.com&path=%2f#🇭🇰
 hysteria2://oCYFcbOo8s@201.51.24.4:443?sni=hys22.wba-pn.ru#🇳🇱
-hysteria2://b84969fc-0d7d-428e-ac67-68feccfa2559@92.242.165.141:8443?sni=speedtestmark.com#🇫🇮
+hysteria2://b84969fc-0d7d-428e-ac67-68feccfa2559@92.242.165.141:8443?sni=speedtestmark.com#🇬🇧
 hysteria2://3fed19ea-1671-11f0-bd2e-f23c9164ca5d@203.198.86.142:443?sni=bfe4e87e-tmm5c0-twj07b-fm2v.nw4.hyhuawei.com&path=%2f#🇭🇰
 hysteria2://88f6e3c4-1d01-11ef-812c-f23c91cfbbc9@065903d9-tpneo0-trdynx-1rk9y.hk3.hyhuawei.com:443?sni=065903d9-tpneo0-trdynx-1rk9y.hk3.hyhuawei.com&path=%2f#🇭🇰
 hysteria2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@203.198.86.142:443?sni=10839548-tmm5c0-ttyyk7-1h0r9.nw4.hyhuawei.com&path=%2f#🇭🇰
 hysteria2://OD6gGbGU9a@195.133.24.124:443?sni=hys26.wba-pn.ru#🇳🇱
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi#🇦🇪
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi#🇺🇸
 hysteria2://d283bbfe-d5cd-4576-bc1a-630a7a5ad829@209.33.171.73:443?sni=counterorder.newbuzideas.org&path=%2f#🇯🇵
 hysteria2://dongtaiwang.com@142.249.37.90:44356?sni=hy2.561891.xyz#🇺🇸
 hysteria2://203d1d64-3313-11ed-bb74-f23c9164ca5d@203.198.86.142:443?sni=48aab474-tpneo0-trpvht-1ey07.nw4.hyhuawei.com&path=%2f#🇭🇰
@@ -34,7 +34,7 @@ hysteria2://c12f73f6-e8c7-11ed-9246-f23c9164ca5d@203.198.86.142:443?sni=193d0c41
 hysteria2://6d4abac0-86e6-11ef-83cc-f23c913c8d2b@203.198.86.142:443?sni=fc0786a4-tmm5c0-tw2fdz-1s824.nw4.hyhuawei.com&path=%2f#🇭🇰
 hysteria2://b71c9fb5-fcdd-427e-816a-15dd2e511829@kz1.my-cdn.org:443?sni=kz1.my-cdn.org&path=%2f#🇰🇿
 hysteria2://s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z@46.229.243.133:8443?sni=grape-turbo-fr.roxa.org#🇳🇱
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?sni=mother-earth.fyi#🇦🇪
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?sni=mother-earth.fyi#🇺🇸
 hysteria2://s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z@46.229.243.131:8443?sni=grape-turbo-fr.roxa.org#🇳🇱
 hysteria2://dongtaiwang.com@hy2.561891.xyz:44356?sni=hy2.561891.xyz#🇺🇸
 hysteria2://5a4c13ae-6673-11ee-a149-f23c9164ca5d@203.198.86.142:443?sni=b349b298-tmm5c0-tpda83-1lkbs.nw4.hyhuawei.com&path=%2f#🇭🇰
