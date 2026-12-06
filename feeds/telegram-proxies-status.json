@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T02:51:53Z",
+  "generated_at": "2026-12-06T11:05:50Z",
   "sources_total": 8,
   "sources_ok": 8,
   "sources_failed": 0,
@@ -8,65 +8,65 @@
   "tested": 300,
   "verified_this_run": 221,
   "failed_or_unresolved": 79,
-  "recent_including_stale": 268,
+  "recent_including_stale": 273,
   "checker": "alimghmi/mtproxychecker@80224c93c47242575107c83eb603d675e49226e8",
   "verification_scope": "runner-side MTProto handshake; user's own device/network must re-test",
   "source_results": [
     {
       "id": "iwizard7-mtproxy-working",
       "ok": true,
-      "links_found": 318,
-      "valid_candidates": 318,
-      "elapsed_ms": 95
+      "links_found": 322,
+      "valid_candidates": 322,
+      "elapsed_ms": 177
     },
     {
       "id": "iwizard7-mtproxy-stable",
       "ok": true,
-      "links_found": 466,
-      "valid_candidates": 466,
-      "elapsed_ms": 93
+      "links_found": 485,
+      "valid_candidates": 485,
+      "elapsed_ms": 149
     },
     {
       "id": "tgmtproxy-public-list",
       "ok": true,
       "links_found": 900,
       "valid_candidates": 895,
-      "elapsed_ms": 91
+      "elapsed_ms": 71
     },
     {
       "id": "tgmtproxy-pages-list",
       "ok": true,
       "links_found": 900,
       "valid_candidates": 895,
-      "elapsed_ms": 142
+      "elapsed_ms": 170
     },
     {
       "id": "telegram-mtproxies",
       "ok": true,
       "links_found": 14,
       "valid_candidates": 13,
-      "elapsed_ms": 691
+      "elapsed_ms": 855
     },
     {
       "id": "telegram-mtp4tg",
       "ok": true,
       "links_found": 28,
       "valid_candidates": 28,
-      "elapsed_ms": 626
+      "elapsed_ms": 844
     },
     {
       "id": "telegram-telmtproto",
       "ok": true,
       "links_found": 27,
       "valid_candidates": 27,
-      "elapsed_ms": 615
+      "elapsed_ms": 850
     },
     {
       "id": "telegram-raydikalx",
       "ok": true,
       "links_found": 0,
       "valid_candidates": 0,
-      "elapsed_ms": 665
+      "elapsed_ms": 894
     }
   ]
 }
