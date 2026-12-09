@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T21:02:15Z",
+  "generated_at": "2026-12-09T05:57:27Z",
   "repository": "https://github.com/shmm66/HTunnel-Source-Library",
   "schedule": "best-effort every 30 minutes (UTC)",
   "source_count": 15,
@@ -8,8 +8,8 @@
   "failed_sources": 0,
   "candidate_counts": {
     "total": 2000,
-    "fresh": 1597,
-    "fallback": 403
+    "fresh": 1836,
+    "fallback": 164
   },
   "reachability_tested": false,
   "source_results": [
@@ -17,9 +17,9 @@
       "id": "raydikalx-verified",
       "kind": "raw",
       "ok": true,
-      "found": 1005,
-      "accepted": 849,
-      "elapsed_ms": 185
+      "found": 1329,
+      "accepted": 1068,
+      "elapsed_ms": 166
     },
     {
       "id": "chaishpish-public-subscription",
@@ -27,7 +27,7 @@
       "ok": true,
       "found": 18,
       "accepted": 17,
-      "elapsed_ms": 133
+      "elapsed_ms": 121
     },
     {
       "id": "v2rayroot-vless",
@@ -35,7 +35,7 @@
       "ok": true,
       "found": 263,
       "accepted": 211,
-      "elapsed_ms": 117
+      "elapsed_ms": 98
     },
     {
       "id": "v2rayroot-vmess",
@@ -43,7 +43,7 @@
       "ok": true,
       "found": 14,
       "accepted": 0,
-      "elapsed_ms": 99
+      "elapsed_ms": 139
     },
     {
       "id": "v2rayroot-shadowsocks",
@@ -51,23 +51,23 @@
       "ok": true,
       "found": 301,
       "accepted": 282,
-      "elapsed_ms": 120
+      "elapsed_ms": 275
     },
     {
       "id": "whitedns-subscription",
       "kind": "raw",
       "ok": true,
-      "found": 93,
-      "accepted": 67,
-      "elapsed_ms": 186
+      "found": 144,
+      "accepted": 95,
+      "elapsed_ms": 124
     },
     {
       "id": "multi-proxy-config-fetcher",
       "kind": "raw",
       "ok": true,
-      "found": 404,
-      "accepted": 303,
-      "elapsed_ms": 120
+      "found": 540,
+      "accepted": 387,
+      "elapsed_ms": 445
     },
     {
       "id": "telegram-alpha_v2ray_iran",
@@ -75,15 +75,15 @@
       "ok": true,
       "found": 0,
       "accepted": 0,
-      "elapsed_ms": 1011
+      "elapsed_ms": 920
     },
     {
       "id": "telegram-farah_vpn",
       "kind": "telegram",
       "ok": true,
-      "found": 184,
-      "accepted": 142,
-      "elapsed_ms": 1095
+      "found": 189,
+      "accepted": 152,
+      "elapsed_ms": 947
     },
     {
       "id": "telegram-zibanabz",
@@ -91,15 +91,15 @@
       "ok": true,
       "found": 7,
       "accepted": 4,
-      "elapsed_ms": 1053
+      "elapsed_ms": 909
     },
     {
       "id": "telegram-vaddress",
       "kind": "telegram",
       "ok": true,
-      "found": 19,
-      "accepted": 15,
-      "elapsed_ms": 949
+      "found": 20,
+      "accepted": 16,
+      "elapsed_ms": 826
     },
     {
       "id": "telegram-letiranbreath",
@@ -107,7 +107,7 @@
       "ok": true,
       "found": 0,
       "accepted": 0,
-      "elapsed_ms": 994
+      "elapsed_ms": 862
     },
     {
       "id": "telegram-mitivpn",
@@ -115,7 +115,7 @@
       "ok": true,
       "found": 0,
       "accepted": 0,
-      "elapsed_ms": 1041
+      "elapsed_ms": 972
     },
     {
       "id": "telegram-xgvpn",
@@ -123,15 +123,15 @@
       "ok": true,
       "found": 0,
       "accepted": 0,
-      "elapsed_ms": 664
+      "elapsed_ms": 571
     },
     {
       "id": "telegram-v2ray_free_conf",
       "kind": "telegram",
       "ok": true,
-      "found": 19,
-      "accepted": 14,
-      "elapsed_ms": 932
+      "found": 20,
+      "accepted": 19,
+      "elapsed_ms": 795
     }
   ]
 }
