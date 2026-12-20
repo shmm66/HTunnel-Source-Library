@@ -1,72 +1,72 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T02:42:04Z",
+  "generated_at": "2026-12-20T08:50:34Z",
   "sources_total": 8,
   "sources_ok": 8,
   "sources_failed": 0,
   "candidates": 300,
   "tested": 300,
-  "verified_this_run": 279,
-  "failed_or_unresolved": 21,
-  "recent_including_stale": 345,
+  "verified_this_run": 281,
+  "failed_or_unresolved": 19,
+  "recent_including_stale": 335,
   "checker": "alimghmi/mtproxychecker@80224c93c47242575107c83eb603d675e49226e8",
   "verification_scope": "runner-side MTProto handshake; user's own device/network must re-test",
   "source_results": [
     {
       "id": "iwizard7-mtproxy-working",
       "ok": true,
-      "links_found": 362,
-      "valid_candidates": 362,
-      "elapsed_ms": 168
+      "links_found": 346,
+      "valid_candidates": 346,
+      "elapsed_ms": 63
     },
     {
       "id": "iwizard7-mtproxy-stable",
       "ok": true,
-      "links_found": 478,
-      "valid_candidates": 478,
-      "elapsed_ms": 154
+      "links_found": 440,
+      "valid_candidates": 440,
+      "elapsed_ms": 56
     },
     {
       "id": "tgmtproxy-public-list",
       "ok": true,
       "links_found": 900,
-      "valid_candidates": 895,
-      "elapsed_ms": 198
+      "valid_candidates": 894,
+      "elapsed_ms": 92
     },
     {
       "id": "tgmtproxy-pages-list",
       "ok": true,
       "links_found": 900,
-      "valid_candidates": 895,
-      "elapsed_ms": 233
+      "valid_candidates": 894,
+      "elapsed_ms": 127
     },
     {
       "id": "telegram-mtproxies",
       "ok": true,
       "links_found": 14,
       "valid_candidates": 13,
-      "elapsed_ms": 773
+      "elapsed_ms": 836
     },
     {
       "id": "telegram-mtp4tg",
       "ok": true,
-      "links_found": 26,
-      "valid_candidates": 26,
-      "elapsed_ms": 853
+      "links_found": 25,
+      "valid_candidates": 25,
+      "elapsed_ms": 843
     },
     {
       "id": "telegram-telmtproto",
       "ok": true,
-      "links_found": 22,
-      "valid_candidates": 22,
-      "elapsed_ms": 729
+      "links_found": 24,
+      "valid_candidates": 24,
+      "elapsed_ms": 586
     },
     {
       "id": "telegram-raydikalx",
       "ok": true,
       "links_found": 0,
       "valid_candidates": 0,
-      "elapsed_ms": 1118
+      "elapsed_ms": 679
     }
   ]
 }
