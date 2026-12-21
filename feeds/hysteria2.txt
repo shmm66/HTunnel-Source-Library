@@ -1,5 +1,4 @@
 hysteria2://OD6gGbGU9a@hys26.wba-pn.ru:443?sni=hys26.wba-pn.ru#🇳🇱
-hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435?sni=zaobasg.890718.xyz#%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%40WhiteDNS%20%7C%20SG163%7C586KB%2Fs%7CDNSOK%7CGPT%E2%81%BA-SG
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#🇺🇸
 hysteria2://oCYFcbOo8s@201.51.24.4:443?sni=hys22.wba-pn.ru#🇳🇱
 hysteria2://OD6gGbGU9a@195.133.24.124:443?sni=hys26.wba-pn.ru#🇳🇱
