@@ -1,72 +1,72 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T20:09:46Z",
+  "generated_at": "2026-12-25T00:26:32Z",
   "sources_total": 8,
   "sources_ok": 8,
   "sources_failed": 0,
   "candidates": 300,
   "tested": 300,
-  "verified_this_run": 281,
-  "failed_or_unresolved": 19,
-  "recent_including_stale": 347,
+  "verified_this_run": 274,
+  "failed_or_unresolved": 26,
+  "recent_including_stale": 342,
   "checker": "alimghmi/mtproxychecker@80224c93c47242575107c83eb603d675e49226e8",
   "verification_scope": "runner-side MTProto handshake; user's own device/network must re-test",
   "source_results": [
     {
       "id": "iwizard7-mtproxy-working",
       "ok": true,
-      "links_found": 360,
-      "valid_candidates": 360,
-      "elapsed_ms": 82
+      "links_found": 285,
+      "valid_candidates": 285,
+      "elapsed_ms": 213
     },
     {
       "id": "iwizard7-mtproxy-stable",
       "ok": true,
-      "links_found": 448,
-      "valid_candidates": 448,
-      "elapsed_ms": 150
+      "links_found": 504,
+      "valid_candidates": 504,
+      "elapsed_ms": 216
     },
     {
       "id": "tgmtproxy-public-list",
       "ok": true,
       "links_found": 900,
       "valid_candidates": 894,
-      "elapsed_ms": 137
+      "elapsed_ms": 243
     },
     {
       "id": "tgmtproxy-pages-list",
       "ok": true,
       "links_found": 900,
       "valid_candidates": 894,
-      "elapsed_ms": 182
+      "elapsed_ms": 173
     },
     {
       "id": "telegram-mtproxies",
       "ok": true,
       "links_found": 14,
       "valid_candidates": 13,
-      "elapsed_ms": 850
+      "elapsed_ms": 699
     },
     {
       "id": "telegram-mtp4tg",
       "ok": true,
       "links_found": 23,
       "valid_candidates": 23,
-      "elapsed_ms": 883
+      "elapsed_ms": 715
     },
     {
       "id": "telegram-telmtproto",
       "ok": true,
       "links_found": 22,
       "valid_candidates": 22,
-      "elapsed_ms": 791
+      "elapsed_ms": 679
     },
     {
       "id": "telegram-raydikalx",
       "ok": true,
       "links_found": 0,
       "valid_candidates": 0,
-      "elapsed_ms": 1738
+      "elapsed_ms": 902
     }
   ]
 }
